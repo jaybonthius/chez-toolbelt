@@ -28,3 +28,6 @@
 [submodule "chez-process"]
 	path = chez-process
 	url = https://github.com/jaybonthius/chez-process.git
+[submodule "chez-djot"]
+	path = chez-djot
+	url = https://github.com/jaybonthius/chez-djot.git
