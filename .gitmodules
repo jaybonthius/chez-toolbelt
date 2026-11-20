@@ -31,3 +31,12 @@
 [submodule "chez-djot"]
 	path = chez-djot
 	url = https://github.com/jaybonthius/chez-djot.git
+[submodule "chez-analysis"]
+	path = chez-analysis
+	url = https://github.com/jaybonthius/chez-analysis.git
+[submodule "chez-fmt"]
+	path = chez-fmt
+	url = https://github.com/jaybonthius/chez-fmt.git
+[submodule "chez-lsp"]
+	path = chez-lsp
+	url = https://github.com/jaybonthius/chez-lsp.git
