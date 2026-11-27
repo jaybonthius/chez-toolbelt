@@ -40,3 +40,6 @@
 [submodule "chez-lsp"]
 	path = chez-lsp
 	url = https://github.com/jaybonthius/chez-lsp.git
+[submodule "chez-test"]
+	path = chez-test
+	url = https://github.com/jaybonthius/chez-test.git
