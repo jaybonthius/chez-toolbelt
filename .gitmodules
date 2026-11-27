@@ -43,3 +43,6 @@
 [submodule "chez-test"]
 	path = chez-test
 	url = https://github.com/jaybonthius/chez-test.git
+[submodule "chez-cdp"]
+	path = chez-cdp
+	url = https://github.com/jaybonthius/chez-cdp.git
