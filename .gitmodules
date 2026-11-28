@@ -46,3 +46,9 @@
 [submodule "chez-cdp"]
 	path = chez-cdp
 	url = https://github.com/jaybonthius/chez-cdp.git
+[submodule "chez-inotify"]
+	path = chez-inotify
+	url = https://github.com/jaybonthius/chez-inotify.git
+[submodule "chez-diff"]
+	path = chez-diff
+	url = https://github.com/jaybonthius/chez-diff.git
