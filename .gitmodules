@@ -52,3 +52,18 @@
 [submodule "chez-diff"]
 	path = chez-diff
 	url = https://github.com/jaybonthius/chez-diff.git
+[submodule "chez-timeseries"]
+	path = chez-timeseries
+	url = https://github.com/jaybonthius/chez-timeseries.git
+[submodule "chez-host"]
+	path = chez-host
+	url = https://github.com/jaybonthius/chez-host.git
+[submodule "chez-procfs"]
+	path = chez-procfs
+	url = https://github.com/jaybonthius/chez-procfs.git
+[submodule "chez-sysfs"]
+	path = chez-sysfs
+	url = https://github.com/jaybonthius/chez-sysfs.git
+[submodule "chez-cgroupfs"]
+	path = chez-cgroupfs
+	url = https://github.com/jaybonthius/chez-cgroupfs.git
