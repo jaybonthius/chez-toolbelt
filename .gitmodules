@@ -67,3 +67,6 @@
 [submodule "chez-cgroupfs"]
 	path = chez-cgroupfs
 	url = https://github.com/jaybonthius/chez-cgroupfs.git
+[submodule "chez-unix-socket"]
+	path = chez-unix-socket
+	url = https://github.com/jaybonthius/chez-unix-socket.git
