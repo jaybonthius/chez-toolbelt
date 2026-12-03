@@ -73,3 +73,6 @@
 [submodule "chez-futo-swipe"]
 	path = chez-futo-swipe
 	url = https://github.com/jaybonthius/chez-futo-swipe.git
+[submodule "setup-chez-scheme"]
+	path = setup-chez-scheme
+	url = https://github.com/jaybonthius/setup-chez-scheme.git
