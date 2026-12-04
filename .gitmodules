@@ -76,3 +76,9 @@
 [submodule "setup-chez-scheme"]
 	path = setup-chez-scheme
 	url = https://github.com/jaybonthius/setup-chez-scheme.git
+[submodule "chez-file-notify"]
+	path = chez-file-notify
+	url = https://github.com/jaybonthius/chez-file-notify.git
+[submodule "chez-pcre2"]
+	path = chez-pcre2
+	url = https://github.com/jaybonthius/chez-pcre2.git
