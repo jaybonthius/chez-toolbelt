@@ -82,3 +82,12 @@
 [submodule "chez-pcre2"]
 	path = chez-pcre2
 	url = https://github.com/jaybonthius/chez-pcre2.git
+[submodule "chez-log"]
+	path = chez-log
+	url = https://github.com/jaybonthius/chez-log.git
+[submodule "chez-ansi"]
+	path = chez-ansi
+	url = https://github.com/jaybonthius/chez-ansi.git
+[submodule "chez-progress"]
+	path = chez-progress
+	url = https://github.com/jaybonthius/chez-progress.git
