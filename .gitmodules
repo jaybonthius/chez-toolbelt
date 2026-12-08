@@ -100,3 +100,6 @@
 [submodule "chez-html"]
 	path = chez-html
 	url = https://github.com/jaybonthius/chez-html.git
+[submodule "chez-url"]
+	path = chez-url
+	url = https://github.com/jaybonthius/chez-url.git
