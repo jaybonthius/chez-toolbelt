@@ -91,3 +91,9 @@
 [submodule "chez-progress"]
 	path = chez-progress
 	url = https://github.com/jaybonthius/chez-progress.git
+[submodule "chez-base64"]
+	path = chez-base64
+	url = https://github.com/jaybonthius/chez-base64.git
+[submodule "chez-mime"]
+	path = chez-mime
+	url = https://github.com/jaybonthius/chez-mime.git
