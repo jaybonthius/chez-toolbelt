@@ -103,3 +103,6 @@
 [submodule "chez-url"]
 	path = chez-url
 	url = https://github.com/jaybonthius/chez-url.git
+[submodule "chez-libcurl"]
+	path = chez-libcurl
+	url = https://github.com/jaybonthius/chez-libcurl.git
