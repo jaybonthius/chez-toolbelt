@@ -97,3 +97,6 @@
 [submodule "chez-mime"]
 	path = chez-mime
 	url = https://github.com/jaybonthius/chez-mime.git
+[submodule "chez-html"]
+	path = chez-html
+	url = https://github.com/jaybonthius/chez-html.git
