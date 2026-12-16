@@ -115,3 +115,6 @@
 [submodule "chez-datetime"]
 	path = chez-datetime
 	url = https://github.com/jaybonthius/chez-datetime.git
+[submodule "chez-digest"]
+	path = chez-digest
+	url = https://github.com/jaybonthius/chez-digest.git
