@@ -112,3 +112,6 @@
 [submodule "chez-sqlite"]
 	path = chez-sqlite
 	url = https://github.com/jaybonthius/chez-sqlite.git
+[submodule "chez-datetime"]
+	path = chez-datetime
+	url = https://github.com/jaybonthius/chez-datetime.git
