@@ -109,3 +109,6 @@
 [submodule "chez-encoding"]
 	path = chez-encoding
 	url = https://github.com/jaybonthius/chez-encoding.git
+[submodule "chez-sqlite"]
+	path = chez-sqlite
+	url = https://github.com/jaybonthius/chez-sqlite.git
