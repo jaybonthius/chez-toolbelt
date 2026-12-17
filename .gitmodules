@@ -67,9 +67,6 @@
 [submodule "chez-cgroupfs"]
 	path = chez-cgroupfs
 	url = https://github.com/jaybonthius/chez-cgroupfs.git
-[submodule "chez-unix-socket"]
-	path = chez-unix-socket
-	url = https://github.com/jaybonthius/chez-unix-socket.git
 [submodule "chez-futo-swipe"]
 	path = chez-futo-swipe
 	url = https://github.com/jaybonthius/chez-futo-swipe.git
@@ -118,3 +115,6 @@
 [submodule "chez-digest"]
 	path = chez-digest
 	url = https://github.com/jaybonthius/chez-digest.git
+[submodule "chez-net"]
+	path = chez-net
+	url = https://github.com/jaybonthius/chez-net.git
