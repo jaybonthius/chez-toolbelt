@@ -118,3 +118,6 @@
 [submodule "chez-net"]
 	path = chez-net
 	url = https://github.com/jaybonthius/chez-net.git
+[submodule "chez-unicode-width"]
+	path = chez-unicode-width
+	url = https://github.com/jaybonthius/chez-unicode-width.git
