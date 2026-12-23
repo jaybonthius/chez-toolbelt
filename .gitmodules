@@ -127,3 +127,6 @@
 [submodule "chez-ai"]
 	path = chez-ai
 	url = https://github.com/jaybonthius/chez-ai.git
+[submodule "chez-cbor"]
+	path = chez-cbor
+	url = https://github.com/jaybonthius/chez-cbor.git
