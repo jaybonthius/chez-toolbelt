@@ -139,3 +139,6 @@
 [submodule "chez-property"]
 	path = chez-property
 	url = https://github.com/jaybonthius/chez-property.git
+[submodule "chez-libpq"]
+	path = chez-libpq
+	url = https://github.com/jaybonthius/chez-libpq.git
