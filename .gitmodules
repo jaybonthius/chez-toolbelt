@@ -136,3 +136,6 @@
 [submodule "chez-xml"]
 	path = chez-xml
 	url = https://github.com/jaybonthius/chez-xml.git
+[submodule "chez-property"]
+	path = chez-property
+	url = https://github.com/jaybonthius/chez-property.git
