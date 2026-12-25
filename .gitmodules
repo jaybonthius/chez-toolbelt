@@ -133,3 +133,6 @@
 [submodule "chez-fit"]
 	path = chez-fit
 	url = https://github.com/jaybonthius/chez-fit.git
+[submodule "chez-xml"]
+	path = chez-xml
+	url = https://github.com/jaybonthius/chez-xml.git
