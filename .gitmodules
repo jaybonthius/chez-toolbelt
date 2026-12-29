@@ -142,3 +142,6 @@
 [submodule "chez-libpq"]
 	path = chez-libpq
 	url = https://github.com/jaybonthius/chez-libpq.git
+[submodule "chez-ical"]
+	path = chez-ical
+	url = https://github.com/jaybonthius/chez-ical.git
