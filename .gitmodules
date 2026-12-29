@@ -145,3 +145,6 @@
 [submodule "chez-ical"]
 	path = chez-ical
 	url = https://github.com/jaybonthius/chez-ical.git
+[submodule "chez-org-syntax"]
+	path = chez-org-syntax
+	url = https://github.com/jaybonthius/chez-org-syntax.git
